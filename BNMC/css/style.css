@@ -1,0 +1,404 @@
+body {
+  overflow-x: hidden; 
+}
+.smi {
+    height: 30px;
+    width: 30px;
+    /* border:1px solid maroon; */
+    border-radius: 50%;
+    text-align: center;
+    padding-top: 2px;
+}
+.border-dotted-marron {
+    border-bottom: 2px dotted maroon;
+}
+
+.text-maroon {
+    color: maroon;
+}
+.topnav:hover
+{
+    color: green;
+}
+
+.btn-maroon {
+    background-color: maroon;
+    color: white;
+}
+
+.btn-maroon:hover {
+    background-color: maroon;
+    color: white;
+}
+
+.bg-maroon {
+    background-color: maroon;
+}
+
+.border-dashed-maroon {
+    border-top: 2px dashed maroon;
+    border-bottom: 2px dashed maroon;
+}
+
+.notice {
+    max-height: 300px;
+    overflow: hidden;
+}
+
+.Pnotice {
+    background-color: #E3F9CB;
+}
+.aboutpara
+{
+    text-align: justify;
+}
+.mentorcards
+{
+    box-shadow: 3px 3px 10px;
+}
+.mentorcards:hover{
+    box-shadow: 2px 2px 5px lightgrey;
+}
+.heading::after {
+    content: '';
+    height: 5px;
+    width: 50px;
+    background-color: #27B884;
+    position: absolute;
+    margin-top: 45px;
+    left: 46%;
+}
+
+.heading::before {
+    content: '';
+    height: 3px;
+    width: 130px;
+    background-color: grey;
+    position: absolute;
+    margin-top: 46px;
+    left: 43%;
+}
+
+.dropdown-menu
+{
+    background-color: maroon;
+}
+.dropdown-item
+{
+    color: white;
+}
+.dropdown-item:hover
+{
+    background-color: maroon;
+    color: green;
+}
+.pm {
+    height: 350px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.9), rgba(150, 0, 0, 0.9)), url('../images/pm.jpeg');
+    background-position: center;
+    background-size: cover;
+}
+
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sis {
+    height: 300px;
+    background: linear-gradient(180deg, rgba(150, 0, 0, 0.5), rgba(150, 0, 0, 0.5)), url('../images/pm.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.button {
+    margin-left: 550px;
+}
+.heading1::after {
+    content: '';
+    height: 5px;
+    width: 46px;
+    background-color: #27B884;
+    position: absolute;
+    margin-top: 45px;
+    left: 48%;
+}
+
+.heading1::before {
+    content: '';
+    height: 3px;
+    width: 120px;
+    background-color: grey;
+    position: absolute;
+    margin-top: 46px;
+    left: 45%;
+}
+.heading2::after {
+    content: '';
+    height: 3px;
+    width: 50px;
+    background-color: #27B884;
+    position: absolute;
+    margin-top: 45px;
+    left: 46%;
+}
+
+.heading2::before {
+    content: '';
+    height: 2px;
+    width: 130px;
+    background-color: white;
+    position: absolute;
+    margin-top: 46px;
+    left: 43%;
+}
+.heading3::after {
+    content: '';
+    height: 3px;
+    width: 50px;
+    background-color: #27B884;
+    position: absolute;
+    margin-top: 45px;
+    left: 48%;
+}
+
+.heading3::before {
+    content: '';
+    height: 2px;
+    width: 130px;
+    background-color: white;
+    position: absolute;
+    margin-top: 46px;
+    left: 45%;
+}
+.pstyle {
+    line-height: 1.2;
+}
+
+.logo-slider {
+    height: 200px;
+}
+
+.image1-size {
+    height: 100px;
+    width: 150px;
+}
+
+.image2-size {
+    height: 110px;
+    width: 100px;
+}
+
+.image3-size {
+    height: 90px;
+    width: 190px;
+}
+
+.image4-size {
+    height: 100px;
+    width: 100px;
+}
+
+.image5-size {
+    height: 100px;
+    width: 100px;
+}
+
+.icon {
+    height: 100px;
+    width: 100px;
+    border: 1px solid maroon;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    font-size: 50px;
+    color: maroon;
+    justify-content: center;
+    margin: 0px auto;   
+}
+.icon:hover
+{
+    background-color: rgb(227, 237, 250);
+}
+.number {
+    font-size: 28px;
+    font-weight: 600;
+    margin: 6px 0 0;
+}
+
+.content {
+    margin: 6px 0 0;
+    color: maroon;
+    font-size: 16px;
+    font-weight: 500;
+}
+.plus {
+  font-size: 30px;                    
+  position: relative;
+  top: -8px;               
+  margin-left: 2px;  
+}
+.circle-img
+{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0px auto;
+    display: block;
+}
+.sis1 {
+    height: 400px;
+    background: linear-gradient(180deg, rgba(150, 0, 0, 0.5), rgba(150, 0, 0, 0.5)), url('../images/pm.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.box
+{
+    height: 280px;
+    width: 330px;
+    overflow: hidden;
+}
+.box img{
+    height: 100%;
+    transition: 0.4s ease-in;
+}
+.icon1
+{
+    position: absolute;
+    margin-top: -50px;
+    margin-left: 20px;
+    color: white;
+    display: none;
+}
+.box:hover img
+{
+    transform: scale(1.1);
+    opacity: 0.7;
+}
+.box:hover .icon1{
+    display: block;
+}
+.gallerybg
+{
+    background-color: #F8F9F8;
+    height: 480px;
+}
+.viewbtn
+{
+    margin-left: 550px;
+}
+/* .gallery1
+{
+    height: 250px;
+}
+ */
+/* .footer1
+{
+    margin-left: 50px;
+} */
+.footer{
+    height: 370px;
+}
+.footer-border
+{
+    border-bottom: 1px solid white;
+    margin-top: 15px;
+}
+.footerlinks
+{
+    display: inline;
+}
+.footerbottom
+{
+    background-color: rgb(81, 2, 2);
+}
+.btne
+{
+    position: fixed;
+    top: 200px;
+    transform: rotate(90deg);
+    left: -50px;
+    animation: blink 3s infinite;
+}
+@keyframes blink {
+    0%
+    {
+
+    }
+    50%
+    {
+        background-color: maroon;
+        color: white;
+    }
+    75%
+    {
+        background-color: rgb(249, 169, 20);
+        color: maroon;
+    }
+    100%
+    {
+        background-color: maroon;
+        color: white;
+    }
+}
+.btn-arrow
+{
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+}
+.btna
+{
+    position: fixed;
+    top: 400px;
+    transform: rotate(90deg);
+    right: -50px;
+    animation: blink 3s infinite;
+}
+.aboutborder
+{
+    border-top: 2px solid maroon;
+}
+.paragraph
+{
+    text-align: justify;
+    line-height:1.4;
+}
+.abouticon
+{
+    color: maroon;
+}
+.pic
+{
+    box-shadow: 5px 5px 8px grey;
+}
+.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; 
+  border-top: 8px solid white;
+  border-bottom: 8px solid white;
+}
+.navbarborder
+{
+    border-bottom: 3px solid rgb(78, 1, 1);
+}
